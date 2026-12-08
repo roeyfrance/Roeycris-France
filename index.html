@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Roey — Student & Aspiring Developer portfolio showcasing projects, skills, and journey." />
+  <title>Roey — Student &amp; Aspiring Developer</title>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Subtle ambient background glow -->
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--bottom" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="My Portfolio Home">
+        <span class="brand__dot"></span>
+        <span>My Portfolio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+        aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link nav-link--cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__pulse"></span>
+            <span>Student &amp; Aspiring Developer</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Roey</span>.<br />
+            Building what's next.
+          </h1>
+
+          <p class="hero__subtitle">
+            I'm a student passionate about software development, clean interfaces, and turning ideas into real projects.
+            This is my space to share what I'm learning and everything I build along the way.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              View Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#about" class="btn btn--ghost">About Me</a>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="portrait-card">
+            <div class="portrait-card__frame">
+              <img src="roey.jpg" alt="Portrait of Roey" class="portrait-card__img" />
+            </div>
+            <div class="portrait-card__badge">
+              <span>Aspiring Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / About Me</span>
+          <h2 class="section-title">A bit about who I am</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__story card reveal">
+            <p>
+              Hey! I'm <strong>Roey</strong>, a student and aspiring developer exploring how software works from the
+              ground up. I enjoy breaking down problems, experimenting with modern web technologies, and building
+              projects that challenge me to level up.
+            </p>
+            <p>
+              Right now, I'm focused on strengthening my fundamentals in programming, web development, and software
+              design — turning classroom concepts and personal ideas into real, usable projects.
+            </p>
+            <p class="about__note">
+              You can customize this bio anytime right inside <code>index.html</code>.
+            </p>
+          </div>
+
+          <div class="about__highlights reveal">
+            <div class="highlight-card card">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Currently Learning</h3>
+                <p>Web fundamentals, JavaScript, responsive UI design, and version control with Git.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card card">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Goal</h3>
+                <p>Ship meaningful projects, collaborate with other builders, and grow into a full-stack developer.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card card">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 6v6l4 2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Status</h3>
+                <p>Student — open to study projects, hackathons, and beginner-friendly collaborations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Education</span>
+          <h2 class="section-title">Educational Background</h2>
+          <p class="section-desc">
+            My academic journey and continuous learning path as an aspiring developer.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-card__degree">Bachelor of Science in Information Technology</h3>
+                  <p class="timeline-card__school">Davao del Sur State College</p>
+                </div>
+                <span class="timeline-card__date">2024 &ndash; Present</span>
+              </div>
+              <p class="timeline-card__desc">
+                Focusing on programming fundamentals, web development, databases, and software engineering principles
+                while building hands-on projects.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Programming Fundamentals</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">Data Structures</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-card__degree">Senior High School &mdash; HUMSS Strand</h3>
+                  <p class="timeline-card__school">Asian Institute of Technology Inc.</p>
+                </div>
+                <span class="timeline-card__date">2022 &ndash; 2024</span>
+              </div>
+              <p class="timeline-card__desc">
+                Developed strong communication, critical thinking, and research skills under the Humanities and Social
+                Sciences strand &mdash; strengths that now help me collaborate effectively and design user-centered
+                software.
+              </p>
+              <div class="tag-list">
+                <span class="tag">HUMSS</span>
+                <span class="tag">Critical Thinking</span>
+                <span class="tag">Communication &amp; Research</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-card__degree">Junior High School</h3>
+                  <p class="timeline-card__school">DICNHS</p>
+                </div>
+                <span class="timeline-card__date">2018 &ndash; 2022</span>
+              </div>
+              <p class="timeline-card__desc">
+                Completed secondary education while strengthening core academic skills, teamwork, and curiosity for
+                technology and problem solving.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Secondary Education</span>
+                <span class="tag">Teamwork</span>
+                <span class="tag">Foundational Skills</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-card__degree">Elementary Education</h3>
+                  <p class="timeline-card__school">RMCES</p>
+                </div>
+                <span class="timeline-card__date">2012 &ndash; 2018</span>
+              </div>
+              <p class="timeline-card__desc">
+                Completed primary education, building early discipline, creativity, and the academic fundamentals that
+                shaped my learning journey.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Primary Education</span>
+                <span class="tag">Early Foundations</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker">03 / Projects</span>
+            <h2 class="section-title">Featured &amp; Upcoming Work</h2>
+            <p class="section-desc">
+              A growing showcase of projects I'm building and planning next. Easy to update from a single list in
+              <code>script.js</code>.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+            <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">Apps</button>
+            <button class="filter-btn" data-filter="upcoming" role="tab" aria-selected="false">Upcoming</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Rendered dynamically from PROJECTS array in script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Skills &amp; Stack</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+          <p class="section-desc">Technologies I'm using today and exploring as I build more projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Frontend &amp; Web</h3>
+            <div class="tag-list">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Programming &amp; Logic</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Data Structures</span>
+              <span class="tag">APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Tools &amp; Workflow</h3>
+            <div class="tag-list">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">DevTools</span>
+              <span class="tag">UI Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <span class="section-kicker">05 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="contact-card__text">
+            Want to chat about a project, share feedback, or collaborate on something cool? Feel free to reach out
+            anytime.
+          </p>
+
+          <div class="contact-card__actions">
+            <a href="https://www.facebook.com/roeycris.france.delos.santos" target="_blank" rel="noopener noreferrer"
+              class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+              </svg>
+              Connect on Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Roey. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="footer__top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
