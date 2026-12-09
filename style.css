@@ -765,6 +765,14 @@ code {
   letter-spacing: -0.015em;
 }
 
+.project-card__title-link {
+  transition: color var(--transition);
+}
+
+.project-card__title-link:hover {
+  color: var(--accent);
+}
+
 .project-card__desc {
   font-size: 0.93rem;
   color: var(--text-muted);

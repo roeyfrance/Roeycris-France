@@ -27,15 +27,15 @@ const PROJECTS = [
     isPlaceholder: false,
   },
   {
-    title: 'Future Project #01',
+    title: 'Propada System',
     description:
-      'A web app currently in the works. Swap this placeholder with your next build — describe the problem it solves and what you learned.',
-    category: 'upcoming',
+      'Capstone study — Web dashboard system developed for the Municipality of Padada.',
+    category: 'web',
     status: 'In Progress',
-    tags: ['JavaScript', 'UI Design', 'API'],
-    liveUrl: '',
+    tags: ['Capstone Study', 'Dashboard', 'Web App'],
+    liveUrl: 'http://127.0.0.1:8000/dashboard/',
     repoUrl: '',
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     title: 'Future Project #02',
@@ -124,12 +124,16 @@ function renderProjects(filter) {
         .map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`)
         .join('');
 
+      const isInternalLive = project.liveUrl && project.liveUrl.startsWith('#');
+      const liveTargetAttrs = isInternalLive ? '' : 'target="_blank" rel="noopener noreferrer"';
+      const titleHtml = project.liveUrl
+        ? `<a href="${escapeHtml(project.liveUrl)}" ${liveTargetAttrs} class="project-card__title-link">${escapeHtml(project.title)}</a>`
+        : escapeHtml(project.title);
+
       const links = [];
       if (project.liveUrl) {
-        const isInternal = project.liveUrl.startsWith('#');
-        const targetAttrs = isInternal ? '' : 'target="_blank" rel="noopener noreferrer"';
         links.push(`
-          <a href="${escapeHtml(project.liveUrl)}" ${targetAttrs} class="project-link">
+          <a href="${escapeHtml(project.liveUrl)}" ${liveTargetAttrs} class="project-link">
             Live Demo &rarr;
           </a>
         `);
@@ -151,7 +155,7 @@ function renderProjects(filter) {
             <span class="project-card__number">${num}</span>
             <span class="status-badge ${statusClass}">${escapeHtml(project.status)}</span>
           </div>
-          <h3 class="project-card__title">${escapeHtml(project.title)}</h3>
+          <h3 class="project-card__title">${titleHtml}</h3>
           <p class="project-card__desc">${escapeHtml(project.description)}</p>
           <div class="tag-list">${tagsHtml}</div>
           <div class="project-card__links">${links.join('')}</div>
